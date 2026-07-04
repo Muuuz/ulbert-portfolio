@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ulbert.ydre — digital diary</title>
+  <meta name="description" content="The digital world of Vathana (ulbert.ydre). Motion graphics designer & fan editor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&family=Press+Start+2P&family=Baloo+2:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <div id="loader">
+    <div class="loader-title">ULBERT.YDRE — MEMORY CARD</div>
+    <div class="loader-bar-track">
+      <div class="loader-bar-fill" id="loaderFill"></div>
+    </div>
+    <div class="loader-sub" id="loaderSub">LOADING SAVE FILE...</div>
+  </div>
+
+  <canvas id="ambient"></canvas>
+  <div class="grain"></div>
+
+  <div id="topbar">
+    <div>VOL. 01 <span style="opacity:.5">/</span> DIGITAL DIARY</div>
+    <div class="name">ULBERT.YDRE</div>
+  </div>
+
+  <nav id="roomnav">
+    <div class="room-slot active" data-target="hero"><span class="label">ENTRANCE</span></div>
+    <div class="room-slot" data-target="archive"><span class="label">ARCHIVE</span></div>
+    <div class="room-slot" data-target="about"><span class="label">ABOUT</span></div>
+    <div class="room-slot" data-target="timeline"><span class="label">JOURNEY</span></div>
+    <div class="room-slot" data-target="music"><span class="label">MUSIC CORNER</span></div>
+    <div class="room-slot" data-target="gallery"><span class="label">GALLERY</span></div>
+    <div class="room-slot" data-target="contact"><span class="label">CONTACT</span></div>
+  </nav>
+
+  <div id="ring" title="???"></div>
+  <div id="ring-msg" class="glass"></div>
+  <div id="kbd-hint">PRESS [M] TO TOGGLE THEME MOON/DAY</div>
+
+  <main>
+
+    <section id="hero">
+      <div class="eyebrow reveal">a forgotten corner of the internet, rebuilt</div>
+      <h1 class="hero-alias reveal"><span class="chrome-word">ulbert.ydre<svg class="sparkle" viewBox="0 0 24 24"
+            style="--top:-18px;--left:4%;--size:16px;--color:var(--blossom);--delay:0s" aria-hidden="true">
+            <path d="M12 0C12.5 6 13 11 24 12C13 13 12.5 18 12 24C11.5 18 11 13 0 12C11 11 11.5 6 12 0Z" />
+          </svg><svg class="sparkle" viewBox="0 0 24 24"
+            style="--top:-10px;--left:46%;--size:11px;--color:var(--chrome-ice);--delay:.6s" aria-hidden="true">
+            <path d="M12 0C12.5 6 13 11 24 12C13 13 12.5 18 12 24C11.5 18 11 13 0 12C11 11 11.5 6 12 0Z" />
+          </svg><svg class="sparkle" viewBox="0 0 24 24"
+            style="--top:52%;--left:-20px;--size:13px;--color:var(--lavender);--delay:1.1s" aria-hidden="true">
+            <path d="M12 0C12.5 6 13 11 24 12C13 13 12.5 18 12 24C11.5 18 11 13 0 12C11 11 11.5 6 12 0Z" />
+          </svg><svg class="sparkle" viewBox="0 0 24 24"
+            style="--bottom:-14px;--left:68%;--size:18px;--color:var(--blossom);--delay:.3s" aria-hidden="true">
+            <path d="M12 0C12.5 6 13 11 24 12C13 13 12.5 18 12 24C11.5 18 11 13 0 12C11 11 11.5 6 12 0Z" />
+          </svg><svg class="sparkle" viewBox="0 0 24 24"
+            style="--top:-6px;--right:-14px;--size:12px;--color:var(--chrome-ice);--delay:1.5s" aria-hidden="true">
+            <path d="M12 0C12.5 6 13 11 24 12C13 13 12.5 18 12 24C11.5 18 11 13 0 12C11 11 11.5 6 12 0Z" />
+          </svg></span></h1>
+      <div class="hero-real reveal"><span class="hr-name">Vathana</span><span class="hr-role">Motion Designer · Fan
+          Editor</span></div>
+      <p class="hero-tag reveal">I cut light out of moving pictures and turn feeling into frames. Welcome to the room
+        where all of it lives.</p>
+      <div class="scroll-hint reveal"><span>SCROLL TO ENTER</span>
+        <div class="line"></div>
+      </div>
+    </section>
+
+    <section id="archive">
+      <div class="archive-head reveal">
+        <h2>The Archive</h2>
+        <p>A save file of selected edits — chosen not for perfection, but for the moment each one captured.</p>
+      </div>
+      <div class="disc-grid">
+        <div class="disc-card glass reveal" data-video="https://www.tiktok.com/@ulbert.ydre/video/7607243158434352391"
+          data-title="Moonlit Reprise" tabindex="0" role="button" aria-haspopup="dialog"
+          aria-label="Play Moonlit Reprise">
+          <div class="disc-glow"></div>
+          <video class="card-preview" muted loop playsinline>
+            <source src="video\snaptik_7607243158434352391_v3.mp4" type="video/mp4">
+          </video>
+          <span class="disc-num">FILE 01</span>
+          <h3>Moonlit Reprise</h3>
+          <p class="disc-meta">AMV · Sync Edit · 2025</p><span class="disc-play">▶</span>
+        </div>
+        <div class="disc-card glass reveal" data-video="https://www.tiktok.com/@ulbert.ydre/video/7605826069249199378" 
+          data-title="Static & Silver"
+          tabindex="0" role="button" aria-haspopup="dialog" aria-label="Play Static and Silver">
+          <div class="disc-glow"></div>
+          <video class="card-preview" muted loop playsinline>
+            <source src="video\2.mp4" type="video/mp4">
+          </video>
+          <span class="disc-num">FILE 02</span>
+          <h3>Static & Silver</h3>
+          <p class="disc-meta">Motion Loop · Concept · 2025</p><span class="disc-play">▶</span>
+        </div>
+        <div class="disc-card glass reveal" data-video="https://www.tiktok.com/@ulbert.ydre/video/7545967879837977864" data-title="Cathedral Bloom"
+          tabindex="0" role="button" aria-haspopup="dialog" aria-label="Play Cathedral Bloom">
+          <div class="disc-glow"></div>
+          <video class="card-preview" muted loop playsinline>
+            <source src="video\3.mp4" type="video/mp4">
+          </video>
+          <span class="disc-num">FILE 03</span>
+          <h3>Cathedral Bloom</h3>
+          <p class="disc-meta">Fan Edit · Color Study · 2024</p><span class="disc-play">▶</span>
+        </div>
+        <div class="disc-card glass reveal" data-video="https://www.tiktok.com/@ulbert.ydre/video/7481493075433442568" data-title="Chrome Hearts"
+          tabindex="0" role="button" aria-haspopup="dialog" aria-label="Play Chrome Hearts">
+          <div class="disc-glow"></div>
+          <video class="card-preview" muted loop playsinline>
+            <source src="video\4.mp4" type="video/mp4">
+          </video>
+          <span class="disc-num">FILE 04</span>
+          <h3>Chrome Hearts</h3>
+          <p class="disc-meta">Y2K Titles · Type Motion · 2024</p><span class="disc-play">▶</span>
+        </div>
+        <div class="disc-card glass reveal" data-video="https://www.tiktok.com/@ulbert.ydre/video/7584341134692945159" data-title="Fog Over Ruins"
+          tabindex="0" role="button" aria-haspopup="dialog" aria-label="Play Fog Over Ruins">
+          <div class="disc-glow"></div>
+          <video class="card-preview" muted loop playsinline>
+            <source src="video\5.mp4" type="video/mp4">
+          </video>
+          <span class="disc-num">FILE 05</span>
+          <h3>Fog Over Ruins</h3>
+          <p class="disc-meta">Cinematic Edit · 2024</p><span class="disc-play">▶</span>
+        </div>
+        <div class="disc-card glass reveal" data-video="https://www.tiktok.com/@ulbert.ydre/video/7572323996541259026" data-title="Petal Static"
+          tabindex="0" role="button" aria-haspopup="dialog" aria-label="Play Petal Static">
+          <div class="disc-glow"></div>
+          <video class="card-preview" muted loop playsinline>
+            <source src="video\6.mp4" type="video/mp4">
+          </video>
+          <span class="disc-num">FILE 06</span>
+          <h3>Petal Static</h3>
+          <p class="disc-meta">Short Loop · Personal · 2023</p><span class="disc-play">▶</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-wrap">
+        <div class="about-portrait reveal">
+          <div class="caption">// PLAYER_01.png</div>
+        </div>
+        <div class="about-text">
+          <div class="eyebrow reveal">about me</div>
+          <h2 class="reveal" style="font-size:clamp(2rem,4vw,3rem); margin-bottom:22px;">Hi, I'm Vathana.</h2>
+          <p class="reveal">I make things move so they feel like they remember something. Motion graphics is where I
+            live during the day — <em>editing is where I live at night</em>.</p>
+          <p class="reveal">I grew up on old internet homepages, save-file menus, and MSN away messages, and somewhere
+            in there I decided the internet should feel like a place, not a product. This is my place.</p>
+          <div class="stat-row reveal">
+            <div class="stat"><b>40+</b><span>EDITS RELEASED</span></div>
+            <div class="stat"><b>5</b><span>YEARS EDITING</span></div>
+            <div class="stat"><b>∞</b><span>REWATCHES OF FAVORITE SCENES</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <div class="eyebrow reveal">creative journey</div>
+      <h2 class="reveal" style="font-size:clamp(2rem,4.5vw,3.4rem); margin-bottom:10px;">How I got here</h2>
+      <div class="tl-wrap">
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div><span class="tl-year">2019</span>
+          <h3>First timeline, first crash</h3>
+          <p>Opened an editor for the first time to sync a fight scene to a song I loved. It crashed twice. I kept going
+            anyway.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div><span class="tl-year">2021</span>
+          <h3>Finding a style</h3>
+          <p>Started chasing color and rhythm over flashy transitions — slower cuts, softer light, more feeling in the
+            pause between beats.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div><span class="tl-year">2023</span>
+          <h3>Motion graphics, properly</h3>
+          <p>Took the same instincts from editing into type and interface motion — glass, chrome, particles, all built
+            by hand.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div><span class="tl-year">2026</span>
+          <h3>Building this world</h3>
+          <p>Everything I've made lives here now — one room at a time, the way I always wanted a website to feel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="music">
+      <div class="eyebrow reveal" style="text-align:center;">music corner</div>
+      <h2 class="reveal" style="text-align:center; font-size:clamp(2rem,4.5vw,3.2rem);">What's playing</h2>
+      <div class="player glass reveal">
+        <div class="player-top">
+          <div class="disc-spin" id="discSpin"></div>
+          <div>
+            <div class="track-name">Moonlight, Slowed</div>
+            <div class="track-sub">AMBIENT LOOP · EDITING PLAYLIST</div>
+          </div>
+        </div>
+        <div class="bars" id="bars"></div>
+        <div class="player-controls">
+          <button class="play-btn" id="playBtn">▶</button>
+          <div class="trackline">
+            <div class="fill"></div>
+          </div>
+          <span style="color:rgba(255,255,255,.4)">01:12 / 03:40</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="eyebrow reveal">gallery</div>
+      <h2 class="reveal" style="font-size:clamp(2rem,4.5vw,3.4rem); margin-bottom:10px;">Frames I kept</h2>
+      <div class="gal-grid">
+        <div class="gal-tile t1 g1 reveal"><span>FOG_001</span></div>
+        <div class="gal-tile t2 g2 reveal"><span>CHROME_HEART</span></div>
+        <div class="gal-tile t3 g3 reveal"><span>PETAL_LOOP</span></div>
+        <div class="gal-tile t4 g4 reveal"><span>CATHEDRAL</span></div>
+        <div class="gal-tile t5 g2 reveal"><span>STATIC_SKY</span></div>
+        <div class="gal-tile t6 g3 reveal"><span>SILVER_RAIN</span></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="eyebrow reveal">contact</div>
+      <h2 class="reveal">Come find me.</h2>
+      <p class="sub reveal">Say hi, send a song, or ask about a project. I'm most alive in the comments.</p>
+      <div class="social-row reveal">
+        <a class="social-card glass" href="https://discord.com" target="_blank" rel="noopener">
+          <span class="icon">✦</span><span class="platform">DISCORD</span><span class="handle">ulbert.ydr</span>
+        </a>
+        <a class="social-card glass" href="https://instagram.com/ulbert.ydr" target="_blank" rel="noopener">
+          <span class="icon">✿</span><span class="platform">INSTAGRAM</span><span class="handle">@ulbert.ydr</span>
+        </a>
+        <a class="social-card glass" href="https://tiktok.com/@ulbert.ydre" target="_blank" rel="noopener">
+          <span class="icon">♫</span><span class="platform">TIKTOK</span><span class="handle">@ulbert.ydre</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="ending">
+      <div class="thanks reveal">Thank you for visiting my world.</div>
+      <div class="credits reveal">
+        DIRECTED, DESIGNED & EDITED BY <b>VATHANA</b><br>
+        A.K.A <b>ULBERT.YDRE</b><br>
+        SAVE FILE COMPLETE — SEE YOU NEXT TIME
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> ULBERT.YDRE — ALL RIGHTS RESERVED</div>
+    <div>BUILT WITH CARE, LATE AT NIGHT</div>
+  </footer>
+
+  <div id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-inner glass">
+      <div class="modal-head">
+        <h3 id="modalTitle">Project</h3>
+        <button class="modal-close" id="modalClose" aria-label="Close video">✕</button>
+      </div>
+      <div class="modal-media" id="modalMedia"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
